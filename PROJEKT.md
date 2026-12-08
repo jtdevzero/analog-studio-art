@@ -35,7 +35,7 @@ Az Analog Studio Art Egyesület belső irányítópultja egyetlen statikus oldal
 - Független QA még nem futott.
 
 ## Utolsó QA-ítélet
-Folyamatban – a 2026-12-08-i független QA eredménye a PR-kommentben lesz.
+2026-12-08 – **Élesíthető** (a PROJEKT.md-PR, csak dokumentáció). Az app állapota: kritikus nincs; fontos – sikertelen mentésnél elvész a módosítás (index.html:906-908), a bezárt panelben ragad a fókusz, olvasási kulcs csak az első hibás mentés után vált olvasási módba (index.html:927). Részletek: a PR #1 QA-kommentje.
 
 ## Mentett adatok formátuma
 Ha az alábbiak közül bármelyik változik, a PR nem merge-elhető automatikusan. (Ez a repó egyébként is csak jóváhagyással merge-elhető.)
